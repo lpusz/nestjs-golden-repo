@@ -27,3 +27,10 @@
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+
+# template additions
+.env.*
+!.env.example
+/coverage
+.claude/settings.local.json
+CLAUDE.local.md
